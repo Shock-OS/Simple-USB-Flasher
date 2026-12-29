@@ -13,7 +13,7 @@ do
         then
             for mountpoint in "${mountpoints[@]}"
             do
-                if ! [[ "$mountpoint" == '/media/'* || "$mountpoint" == '/mnt/'* || -z "$mountpoint" ]]
+                if ! [[ "$mountpoint" == '/run/media/'* || "$mountpoint" == '/run/mnt/'* || "$mountpoint" == '/media/'* || "$mountpoint" == '/mnt/'* || -z "$mountpoint" ]]
                 then
                     continue 2
                 fi
